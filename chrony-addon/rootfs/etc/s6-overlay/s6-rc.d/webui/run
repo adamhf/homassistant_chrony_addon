@@ -1,0 +1,4 @@
+#!/command/with-contenv bash
+
+cd /var/www
+exec python3 /var/www/app.py
